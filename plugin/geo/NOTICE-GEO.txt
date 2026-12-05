@@ -1,0 +1,17 @@
+GEO-0 data notice
+================
+
+The cities, state centers, state geometry and Great Lakes geometry in this
+bundle are derived from public-domain U.S. government sources:
+- U.S. Census Bureau 2023 Gazetteer and 2020 Centers of Population
+- USGS GNIS
+- Natural Earth 1:50m lakes (public domain)
+
+The source wrappers are Apache-2.0 licensed by the TLC Loads project. The
+underlying U.S. Census Bureau works are public domain in the United States
+(17 U.S.C. 105). No OpenStreetMap tiles, third-party map coordinates, tile
+service, API key, or proprietary map SDK are included.
+
+Exact source files and SHA-256:
+us-cities.js  ac2c1288366fd519823021c5ef09500187d31997ccff5ac2bf11fd09d48802bd
+us-state-geom.js  a0d7de7e7fb479a8400630000332955a1e3e6e0193f76ba8b46a045faf82a0b4

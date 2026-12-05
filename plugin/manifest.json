@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "trackwell0.dispatch",
+  "name": "TLC Loads Dispatch",
+  "version": "0.3.0",
+  "author": "Nicholas Trackwell",
+  "description": "Read-only TLC Loads board with a local-only, review-gated dispatch and booking packet queue.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "TLC Loads Dispatch",
+    "description": "Live open-load count, keyboard load browser, and local review packets. Nothing is sent, booked, approved, or rate-promised.",
+    "category": "Productivity",
+    "aliases": [
+      "tlc",
+      "dispatch",
+      "loads"
+    ],
+    "allowMultiple": false
+  }
+}
